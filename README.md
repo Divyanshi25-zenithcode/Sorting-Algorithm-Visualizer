@@ -3,6 +3,9 @@
 An interactive, responsive web application designed to help beginners understand how classic sorting algorithms work by animating every comparison, swap, write, partition, merge, and heap operation step by step.
 
 ---
+## Opening on Laptop & Phone
+- **On a Phone & Laptop (Anywhere):**
+  https://divyanshi25-zenithcode.github.io/Sorting-Algorithm-Visualizer/
 
 ## Features
 
@@ -87,14 +90,3 @@ sorting/
 4. Click **Start** to watch the full animation, or **Step Forward** to inspect one operation at a time. Use **Pause / Resume** and **Reset** anytime.
 
 ---
-
-## Opening on Laptop & Phone
-
-- **On a Laptop (Offline / Direct):**
-  Open `index.html` directly in any modern browser (Chrome, Edge, Firefox, Safari) — no build tools or dependencies required.
-
-- **On a Phone & Laptop (Anywhere):**
-  Host the `sorting` folder as a static site (for example, drag and drop the folder onto [Netlify Drop](https://app.netlify.com/drop) or publish via GitHub Pages) to get a single `https://...` URL you can open on both devices.
-
-- **On a Phone via Local Wi-Fi:**
-  Serve the `sorting` folder over HTTP from your laptop (e.g., `python -m http.server 8080` or `npx serve -l 8080` if Python or Node.js is installed) and open `http://<laptop-lan-ip>:8080/index.html` from your phone on the same Wi-Fi network.
